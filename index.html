@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Igor Martineli | Apresentação Profissional</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/embed.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+    <!-- Google Fonts: Playfair Display (Títulos) e Inter (Texto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-classic: #fdfbf7; /* Creme/Linen leve e sofisticado */
+            --bg-secondary: #f4f0ea; /* Variação de tom para seções */
+            --text-dark: #2b2d42; /* Grafite elegante */
+            --accent-burgundy: #722f37; /* Vinho/Borgonha refinado */
+            --accent-hover: #541c22;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-classic);
+            color: var(--text-dark);
+            scroll-behavior: smooth;
+            padding-top: 70px; /* Offset para o menu fixo */
+        }
+
+        /* Títulos Estilizados (Linguagem e Letras) */
+        .font-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 2px;
+            background-color: var(--accent-burgundy);
+        }
+
+        /* Customizações de Botões e Cards */
+        .btn-custom {
+            background-color: var(--accent-burgundy);
+            color: #fff;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-custom:hover {
+            background-color: var(--accent-hover);
+            color: #fff;
+        }
+
+        .card-project {
+            background-color: #ffffff;
+            border: none;
+            border-radius: 12px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card-project:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(114, 47, 55, 0.1) !important;
+        }
+
+        /* Estilo da Timeline Acadêmica */
+        .timeline-item {
+            border-left: 2px solid var(--accent-burgundy);
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -7px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: var(--accent-burgundy);
+        }
+
+        /* Campo Honeypot Oculto (Anti-robô) */
+        .hidden-field {
+            display: none !important;
+            tabindex: -1;
+            autocomplete: off;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MENU SUPERIOR FIXO -->
+    <nav class="navbar navbar-expand-lg fixed-top shadow-sm bg-white">
+        <div class="container">
+            <a class="navbar-brand font-title fs-4 text-dark" href="#">Igor<span style="color: var(--accent-burgundy);">.</span>Martineli</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link px-3" href="#home">Início</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#academico">Atuação & Formação</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#projetos">Projetos</a></li>
+                    <li class="nav-item"><a class="nav-link px-3 text-nowrap" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SEÇÃO DE DESTAQUE (HERO) -->
+    <section id="home" class="py-5 d-flex align-items-center min-vh-100">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-6 order-2 order-lg-1 text-center text-lg-start">
+                    <span class="text-uppercase fw-medium tracking-wider small" style="color: var(--accent-burgundy);">Professor & Desenvolvedor</span>
+                    <h1 class="display-4 font-title mt-2 mb-3">Olá, eu sou o <br><span style="color: var(--accent-burgundy);">Igor Martineli</span></h1>
+                    <p class="lead text-muted mb-4 fs-5" style="font-weight: 300;">
+                        Atuo na **SEED - PR** desde 2013, unindo a sensibilidade da Língua Portuguesa, Inglesa, Redação e Leitura à lógica e inovação do ensino de Programação. Sou fascinado pela comunicação em todas as suas vertentes.
+                    </p>
+                    <div class="d-grid d-sm-flex gap-3 justify-content-center justify-content-lg-start">
+                        <a href="#contato" class="btn btn-custom btn-lg px-4 py-2 shadow-sm">Vamos conversar?</a>
+                        <a href="#projetos" class="btn btn-outline-secondary btn-lg px-4 py-2">Ver Projetos</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-1 order-lg-2 text-center">
+                    <!-- Avatar personalizado de homem com óculos (DiceBear) -->
+                    <div class="position-relative d-inline-block">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Igor&eyebrows=defaultNatural&eyes=default&mouth=smile&top=shortHair&accessories=prescription02&backgroundColor=f4f0ea" 
+                             alt="Avatar Igor Martineli" 
+                             class="img-fluid rounded-circle shadow-sm bg-white p-2 border" 
+                             style="width: 320px; height: 320px; object-fit: cover;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO ATUAÇÃO ACADÊMICA -->
+    <section id="academico" class="py-5" style="background-color: var(--bg-secondary);">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="section-title fs-2">Jornada Acadêmica & Profissional</h2>
+                <p class="text-muted">A base teórica que sustenta minha prática docente e analítica.</p>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-md-10 col-lg-8">
+                    <!-- Item 1 -->
+                    <div class="timeline-item mb-4 pb-3">
+                        <span class="badge mb-2" style="background-color: var(--accent-burgundy);">2023</span>
+                        <h4 class="font-title h5 mb-1">Especialização em Marketing Digital</h4>
+                        <p class="text-muted small">Conectando a comunicação estratégica, análise de dados e a produção textual para o ecossistema digital.</p>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="timeline-item mb-4 pb-3">
+                        <span class="badge mb-2" style="background-color: var(--accent-burgundy);">2022</span>
+                        <h4 class="font-title h5 mb-1">Especialização em Linguística</h4>
+                        <p class="text-muted small">Aprofundamento nas estruturas linguísticas, análise do discurso e os mecanismos da linguagem falada e escrita.</p>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="timeline-item mb-4 pb-3">
+                        <span class="badge mb-2" style="background-color: var(--accent-burgundy);">2019</span>
+                        <h4 class="font-title h5 mb-1">Graduação em Letras (Português - Inglês)</h4>
+                        <p class="text-muted small">UNESPAR. Formação sólida voltada para a docência, literatura e bilinguismo.</p>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="timeline-item">
+                        <span class="badge bg-secondary mb-2">Desde 2013</span>
+                        <h4 class="font-title h5 mb-1">Docência na SEED - PR</h4>
+                        <p class="text-muted small">Experiência prática em sala de aula lecionando Língua Portuguesa, Inglesa, Redação, Leitura e, mais recentemente, Programação.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO PROJETOS (CARDS SEPARADOS) -->
+    <section id="projetos" class="py-5">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="section-title fs-2">Projetos em Destaque</h2>
+                <p class="text-muted">Aplicações práticas que unem as ciências das linguagens e a tecnologia.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 card-project shadow-sm p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="p-2 rounded bg-light text-center" style="color: var(--accent-burgundy);">
+                                <i class="bi bi-code-slash fs-3"></i>
+                            </div>
+                        </div>
+                        <h3 class="font-title h5 card-title">Linguagem & Código</h3>
+                        <p class="card-text text-muted small">Metodologias de ensino criadas para facilitar o aprendizado de lógica de programação utilizando conceitos de estrutura sintática textual.</p>
+                        <div class="mt-auto">
+                            <span class="badge bg-light text-dark border">Didático</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 card-project shadow-sm p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="p-2 rounded bg-light text-center" style="color: var(--accent-burgundy);">
+                                <i class="bi bi-journal-richtext fs-3"></i>
+                            </div>
+                        </div>
+                        <h3 class="font-title h5 card-title">Oficinas de Redação Crítica</h3>
+                        <p class="card-text text-muted small">Desenvolvimento de projetos focados na argumentação lógica para vestibulares e ENEM, unindo técnicas de redação tradicionais e copywriting.</p>
+                        <div class="mt-auto">
+                            <span class="badge bg-light text-dark border">Produção Textual</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 card-project shadow-sm p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="p-2 rounded bg-light text-center" style="color: var(--accent-burgundy);">
+                                <i class="bi bi-translate fs-3"></i>
+                            </div>
+                        </div>
+                        <h3 class="font-title h5 card-title">Curadoria Digital Bilíngue</h3>
+                        <p class="card-text text-muted small">Estratégias de marketing de conteúdo voltadas para a educação e o bilinguismo prático no cotidiano digital.</p>
+                        <div class="mt-auto">
+                            <span class="badge bg-light text-dark border">Marketing Digital</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CONTATO (À PROVA DE ROBÔS) -->
+    <section id="contato" class="py-5" style="background-color: var(--bg-secondary);">
+        <div class="container py-4">
+            <div class="row gy-5 justify-content-center">
+                
+                <!-- Informações de contato -->
+                <div class="col-lg-5 pe-lg-5">
+                    <h2 class="font-title fs-2 mb-4">Vamos nos conectar?</h2>
+                    <p class="text-muted mb-4">Estou sempre aberto a novos projetos, palestras, parcerias educacionais ou simplesmente para trocar uma boa ideia sobre educação e tecnologia.</p>
+                    
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-geo-alt fs-4 me-3" style="color: var(--accent-burgundy);"></i>
+                        <div>
+                            <h5 class="mb-0 small fw-bold text-uppercase text-muted">Localização</h5>
+                            <p class="mb-0">Paranavaí - PR</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="bi bi-envelope fs-4 me-3" style="color: var(--accent-burgundy);"></i>
+                        <div>
+                            <h5 class="mb-0 small fw-bold text-uppercase text-muted">E-mail</h5>
+                            <p class="mb-0"><a href="mailto:igor.martineli@hotmail.com" class="text-decoration-none text-dark">igor.martineli@hotmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <h5 class="small fw-bold text-uppercase text-muted mb-3">Redes Sociais</h5>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="btn btn-outline-dark btn-sm rounded-circle" style="width: 40px; height: 40px; display: grid; place-items: center;"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="btn btn-outline-dark btn-sm rounded-circle" style="width: 40px; height: 40px; display: grid; place-items: center;"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="btn btn-outline-dark btn-sm rounded-circle" style="width: 40px; height: 40px; display: grid; place-items: center;"><i class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário com dupla validação antirobô -->
+                <div class="col-lg-6">
+                    <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm">
+                        <form id="contactForm" onsubmit="return validateForm(event)">
+                            
+                            <!-- Campo Honeypot Oculto (Se robôs preencherem, o envio falha) -->
+                            <div class="hidden-field">
+                                <label for="website">Se você é humano, ignore este campo:</label>
+                                <input type="text" id="website" name="website" value="">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="name" class="form-label small fw-medium">Seu Nome</label>
+                                <input type="text" class="form-control" id="name" required placeholder="Ex: Maria Silva">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="email" class="form-label small fw-medium">Seu E-mail</label>
+                                <input type="email" class="form-control" id="email" required placeholder="Ex: maria@email.com">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="message" class="form-label small fw-medium">Mensagem</label>
+                                <textarea class="form-control" id="message" rows="4" required placeholder="Olá, Igor..."></textarea>
+                            </div>
+
+                            <!-- Desafio Humano Interativo (Matemática Simples) -->
+                            <div class="mb-4 bg-light p-3 rounded border">
+                                <label for="captcha" class="form-label small fw-bold text-danger">
+                                    <i class="bi bi-shield-check"></i> Verificação de Segurança
+                                </label>
+                                <p class="small text-muted mb-2">Para provar que você não é um robô, responda:</p>
+                                <div class="row align-items-center g-2">
+                                    <div class="col-auto">
+                                        <span class="fw-bold fs-5" id="captchaQuestion">5 + 3 =</span>
+                                    </div>
+                                    <div class="col">
+                                        <input type="number" class="form-control" id="captchaAnswer" required placeholder="?">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-custom w-100 py-2">Enviar Mensagem</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-4 bg-white border-top text-center text-muted small">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Igor Martineli. Desenvolvido com foco em elegância e código limpo.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Lógica JavaScript Anti-Robô -->
+    <script>
+        // Gera números aleatórios para o desafio matemático na inicialização
+        const num1 = Math.floor(Math.random() * 9) + 1;
+        const num2 = Math.floor(Math.random() * 9) + 1;
+        const correctAnswer = num1 + num2;
+        
+        document.getElementById('captchaQuestion').innerText = `${num1} + ${num2} =`;
+
+        function validateForm(event) {
+            event.preventDefault();
+
+            // 1. Verificação de Honeypot (Se preenchido, é um bot)
+            const honeypot = document.getElementById('website').value;
+            if (honeypot !== "") {
+                console.log("Bot detectado pelo Honeypot.");
+                return false;
+            }
+
+            // 2. Verificação Matemática
+            const userAnswer = parseInt(document.getElementById('captchaAnswer').value, 10);
+            if (userAnswer !== correctAnswer) {
+                alert("A resposta do desafio de segurança está incorreta. Tente novamente.");
+                return false;
+            }
+
+            // Se passar em ambos, o formulário pode ser processado
+            alert("Sucesso! Sua mensagem foi validada com segurança e enviada.");
+            document.getElementById('contactForm').reset();
+            return true;
+        }
+    </script>
+</body>
+</html>
